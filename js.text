@@ -1,0 +1,17 @@
+CharAt()// something for tthe string
+charCodeAt()
+codePointAt()
+substring()
+at()
+slice()
+toUpperCase()
+toLowerCase()
+trim(),trimStart(),trimEnd()
+repeat()
+replace()
+replaceAll()
+split()
+
+//"Hello"
+
+//
