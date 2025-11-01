@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Start Bootstrap</title>
+  <style>
+    body, html {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      height: 100%;
+    }
+
+    /* Background image and overlay */
+    .hero {
+      background-image: url('https://images.unsplash.com/photo-1519389950473-47ba0277781c'); /* Replace with your own image if needed */
+      background-size: cover;
+      background-position: center;
+      height: 100vh;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      position: relative;
+    }
+
+    .overlay {
+      position: absolute;
+      top: 20px;
+      left:20px;
+      font-size: 18px;
+      font-weight: bold;
+    }
+
+    .hero-content {
+      z-index: 2;
+      max-width: 800px;
+      padding: 20px;
+    }
+
+    .hero h1 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 30px;
+    }
+
+    .hero button {
+      background-color: #dc3545;
+      border: none;
+      padding: 15px 30px;
+      font-size: 1rem;
+      color: white;
+      cursor: pointer;
+      border-radius: 5px;
+      transition: background-color 0.3s ease;
+    }
+
+    .hero button:hover {
+      background-color: #c82333;
+    }
+
+    /* Navigation bar */
+    .navbar {
+      position: absolute;
+      top: 20px;
+      width: 100%;
+      display: flex;
+      justify-content: flex-end;
+      padding: 20px 40px;
+      z-index: 2;
+    }
+
+    .navbar a {
+      color: white;
+      text-decoration: none;
+      margin-left: 30px;
+      font-weight: bold;
+      transition: color 0.3s ease;
+    }
+
+    .navbar a:hover {
+      color: #ffc107;
+    }
+  </style>
+</head>
+<body>
+  <div class="hero">
+    <div class="overlay" >Start Bootstrap</div>
+    <div class="navbar">
+      <a href="#">About</a>
+      <a href="#">Services</a>
+      <a href="#">Portfolio</a>
+      <a href="#">Contact</a>
+    </div>
+    <div class="hero-content">
+      <h1>YOUR FAVORITE SOURCE OF FREE BOOTSTRAP THEMES</h1>
+      <hr style="width: 70px; border: 2px solid #ff6600; margin: 15px auto" />
+      <p>Start Bootstrap can help you build better websites using the Bootstrap framework! Just download a theme and start customizing, no strings attached!</p>
+      <button>FIND OUT MORE</button>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>John Doe - UX/UI Designer</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+      }
+
+      header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px 20px;
+        background-color: #fff;
+      }
+
+      header .logo {
+        color: #00bcd4;
+        font-weight: bold;
+      }
+
+      header nav ul {
+        list-style: none;
+        display: flex;
+        margin: 0;
+        padding: 0;
+      }
+
+      header nav ul li {
+        margin-right: 20px;
+      }
+
+      header nav ul li a {
+        text-decoration: none;
+        color: #333;
+      }
+
+      .search-icon {
+        margin-left: 20px;
+      }
+
+      .hero {
+        background-image: linear-gradient(
+            rgba(0, 0, 0, 0.5),
+            rgba(0, 0, 0, 0.5)
+          ),
+          url("hero-bg.jpg");
+        background-size: cover;
+        background-position: center;
+        height: 400px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: #fff;
+        text-align: center;
+      }
+
+      .hero h1 {
+        font-size: 40px;
+      }
+
+      .hero h1 span {
+        color: #0a5a5a;
+      }
+
+      .hero button {
+        background-color: #060606;
+        border: none;
+        padding: 10px 20px;
+        color: #fff;
+        cursor: pointer;
+      }
+
+      .about {
+        display: flex;
+        justify-content: space-around;
+        padding: 50px 20px;
+      }
+
+      .my-story {
+        width: 30%;
+        margin-left: -80px;
+      }
+      .personal-info {
+        margin-right: -200px;
+        width: 33%;
+      }
+
+      .my-story button {
+        background-color: #00bcd4;
+        border: none;
+        padding: 10px 20px;
+        color: #fff;
+        cursor: pointer;
+      }
+
+      .image_t {
+        text-align: center;
+        margin: 10px 0;
+      }
+
+      .image_t img {
+        width: 200px;
+        height: 200px;
+      }
+
+      .social-icons a {
+        margin-right: 10px;
+      }
+
+      .social-icons a i {
+        font-size: 20px;
+        color: #333;
+      }
+    </style>
+  </head>
+  <body>
+    <link rel="stylesheet" href="style.css">
+    <header>
+      <div class="logo">MATERIALX</div>
+      <nav>
+        <ul>
+          <li><a href="#">ABOUT ME</a></li>
+          <li><a href="#">RESUME</a></li>
+          <li><a href="#">PORTFOLIO</a></li>
+          <li><a href="#">TEAM</a></li>
+          <li><a href="#">TESTIMONIAL</a></li>
+          <li><a href="#">BLOG</a></li>
+          <li><a href="#">CONTACT</a></li>
+        </ul>
+        <div class="search-icon">
+          <i class="fa fa-search"></i>
+        </div>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="hero-content">
+        <h1><span id="1">HI! I'M </span><span id="2">John Doe</span></h1>
+        <p>UX/UI DESIGNER FROM DHAKA, BANGLADESH</p>
+        <button onclick="hireMe()">HIRE ME</button>
+      </div>
+    </section>
+
+    <section class="about">
+      <div class="my-story">
+        <h2>MY STORY</h2>
+        <p>
+          Hello, I'm a UX/UI Designer & Front-End Developer from Victoria,
+          Australia. I hold a master degree of Web-Designs from the World
+          University.<br />And accomplished to make a type specimen book. It has
+          survived not only five centuries.
+        </p>
+        <button onclick="changeImage()">DOWNLOAD RESUME</button>
+      </div>
+      <div class="image_t">
+        <img src="WhatsApp Image 2025-10-29 at 09.02.58_8a6470a9.jpg" alt="John Doe" />
+      </div>
+      <div class="personal-info">
+        <h2>PERSONAL INFORMATION</h2>
+
+        <ul>
+          <li><strong>Name:</strong> John Doe</li>
+          <li><strong>Age:</strong> 25 Years</li>
+          <li><strong>Phone:</strong> +9123456789</li>
+          <li><strong>Email:</strong> email@domain.com</li>
+          <li><strong>Address:</strong> Dhaka, Bangladesh</li>
+        </ul>
+        <div class="social-icons">
+          <a href="#"><i class="fa fa-facebook"></i></a>
+          <a href="#"><i class="fa fa-twitter"></i></a>
+          <a href="#"><i class="fa fa-instagram"></i></a>
+          <a href="#"><i class="fa fa-linkedin"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <script>
+      function hireMe() {
+        document.getElementById("1").style.color = "sky blue";
+        document.getElementById("2").style.color = "white";
+        var myStory = document.querySelector(".my-story p");
+        myStory.innerHTML =
+          "I'm excited to work with you! Let's create something amazing together.<br>I'm a UX/UI Designer & Front-End Developer with a passion for creating user-friendly and visually appealing designs.";
+      }
+
+      function changeImage() {
+        var image = document.querySelector(".image_t img");
+        image.src = "WhatsApp Image 2025-10-29 at 09.02.58_8a6470a9.jpg"; // Replace with the new image URL
+        image.style.transform = "rotate(360deg)";
+        image.style.transition = "transform 2s";
+        setTimeout(function () {
+          image.style.transform = "rotate(360deg)";
+        }, 1000);
+      }
+    </script>
+  </body>
+</html>
